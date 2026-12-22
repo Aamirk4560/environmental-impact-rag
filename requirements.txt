@@ -1,0 +1,7 @@
+faiss-cpu>=1.9
+gradio>=5.9
+groq>=0.13
+numpy>=1.26
+pandas>=2.2
+python-dotenv>=1.0
+sentence-transformers>=3.3

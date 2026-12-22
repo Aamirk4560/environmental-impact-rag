@@ -1,0 +1,81 @@
+Project Type,Land Use (sq km),Emissions (tons/year),Water Requirement (liters/day),Mitigation Measures,Legal Compliance
+Residential,7,219,4463,"Eco-friendly construction materials, energy conservation",No
+Institutional,1,86,3881,"Water recycling, green energy",No
+Industrial,10,445,4927,"Tree plantation, soil conservation",No
+Institutional,10,368,2748,"Tree plantation, soil conservation",Yes
+Commercial,10,103,1048,"Pollution control systems, green space development",Yes
+Agricultural,1,93,3944,"Solar panels, rainwater harvesting",Yes
+Agricultural,8,137,1513,"Eco-friendly construction materials, energy conservation",No
+Institutional,6,87,842,"Eco-friendly construction materials, energy conservation",No
+Industrial,7,358,2448,"Tree plantation, soil conservation",Yes
+Industrial,7,113,519,"Solar panels, rainwater harvesting",Yes
+Industrial,5,258,1879,"Energy-efficient buildings, waste management",No
+Industrial,10,303,4778,"Solar panels, rainwater harvesting",No
+Institutional,7,222,4918,"Eco-friendly construction materials, energy conservation",No
+Commercial,8,427,2131,"Tree planting, waste management",No
+Industrial,7,293,2622,"Tree planting, waste management",Yes
+Commercial,7,71,4593,"Energy-efficient buildings, waste management",Yes
+Agricultural,4,252,4878,"Solar panels, rainwater harvesting",No
+Commercial,5,70,4436,"Sustainable agriculture, water conservation",Yes
+Industrial,6,404,642,"Energy-efficient buildings, waste management",Yes
+Residential,6,84,4282,"Water recycling, green energy",No
+Commercial,10,426,3587,"Water recycling, green energy",No
+Industrial,5,228,668,"Tree planting, waste management",Yes
+Industrial,2,446,3094,"Eco-friendly construction materials, energy conservation",No
+Institutional,3,231,3013,"Water recycling, green energy",No
+Institutional,10,383,4529,"Sustainable agriculture, water conservation",Yes
+Institutional,1,288,1219,"Wastewater treatment, energy recovery",Yes
+Commercial,7,64,4182,"Wastewater treatment, energy recovery",No
+Institutional,1,105,1893,"Solar panels, rainwater harvesting",Yes
+Residential,6,279,2562,"Eco-friendly construction materials, energy conservation",Yes
+Residential,3,86,1837,"Wastewater treatment, energy recovery",Yes
+Agricultural,4,118,2061,"Wastewater treatment, energy recovery",No
+Commercial,7,196,2536,"Pollution control systems, green space development",Yes
+Agricultural,1,465,3028,"Tree planting, waste management",No
+Agricultural,1,208,2924,"Eco-friendly construction materials, energy conservation",Yes
+Residential,2,230,1077,"Solar panels, rainwater harvesting",No
+Industrial,3,385,804,"Eco-friendly construction materials, energy conservation",No
+Institutional,10,460,3140,"Water recycling, green energy",No
+Commercial,8,76,2631,"Eco-friendly construction materials, energy conservation",No
+Agricultural,8,334,1316,"Wastewater treatment, energy recovery",No
+Industrial,8,389,4336,"Wastewater treatment, energy recovery",No
+Residential,8,492,2979,"Sustainable agriculture, water conservation",No
+Commercial,8,127,1734,"Water recycling, green energy",Yes
+Agricultural,1,225,1439,"Tree plantation, soil conservation",Yes
+Commercial,7,493,4328,"Sustainable agriculture, water conservation",Yes
+Residential,8,316,1146,"Tree planting, waste management",Yes
+Commercial,6,190,3232,"Energy-efficient buildings, waste management",Yes
+Commercial,2,258,803,"Tree planting, waste management",No
+Residential,9,432,3245,"Energy-efficient buildings, waste management",Yes
+Agricultural,2,350,3633,"Eco-friendly construction materials, energy conservation",No
+Agricultural,1,430,1978,"Water recycling, green energy",Yes
+Institutional,10,193,1361,"Solar panels, rainwater harvesting",No
+Institutional,10,433,1996,"Energy-efficient buildings, waste management",Yes
+Industrial,5,207,3679,"Sustainable agriculture, water conservation",Yes
+Industrial,2,222,2840,"Tree planting, waste management",No
+Industrial,1,298,623,"Energy-efficient buildings, waste management",Yes
+Residential,2,237,3301,"Water recycling, green energy",No
+Institutional,7,422,3406,"Eco-friendly construction materials, energy conservation",No
+Commercial,4,396,1712,"Water recycling, green energy",No
+Institutional,2,231,922,"Solar panels, rainwater harvesting",Yes
+Residential,2,467,3585,"Tree planting, waste management",No
+Commercial,10,387,2824,"Wastewater treatment, energy recovery",Yes
+Institutional,3,150,4727,"Pollution control systems, green space development",No
+Institutional,10,492,1672,"Eco-friendly construction materials, energy conservation",No
+Industrial,4,140,3274,"Sustainable agriculture, water conservation",No
+Residential,9,166,1386,"Energy-efficient buildings, waste management",Yes
+Agricultural,10,87,4755,"Eco-friendly construction materials, energy conservation",No
+Agricultural,10,165,3333,"Wastewater treatment, energy recovery",Yes
+Industrial,2,399,4735,"Wastewater treatment, energy recovery",Yes
+Agricultural,6,450,3685,"Pollution control systems, green space development",No
+Industrial,6,496,1100,"Pollution control systems, green space development",No
+Institutional,4,270,4728,"Tree planting, waste management",No
+Industrial,9,100,1823,"Water recycling, green energy",Yes
+Institutional,6,397,4362,"Wastewater treatment, energy recovery",No
+Commercial,7,304,4527,"Solar panels, rainwater harvesting",Yes
+Industrial,8,329,1117,"Eco-friendly construction materials, energy conservation",Yes
+Institutional,6,249,1626,"Pollution control systems, green space development",Yes
+Residential,3,424,2773,"Energy-efficient buildings, waste management",No
+Industrial,8,366,2805,"Pollution control systems, green space development",No
+Agricultural,4,148,839,"Solar panels, rainwater harvesting",Yes
+Industrial,10,87,1560,"Wastewater treatment, energy recovery",No
